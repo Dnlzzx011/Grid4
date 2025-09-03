@@ -1,0 +1,13 @@
+body {
+    display: grid;
+    height: 100vh ;
+    margin: 0;   
+}
+.container {
+    display: grid;
+    grid-template-rows: 2fr 1fr 1fr 1fr;
+    gap: 2px;
+}
+.item{
+    background-color:rgba(27, 82, 202, 0.877);
+}
